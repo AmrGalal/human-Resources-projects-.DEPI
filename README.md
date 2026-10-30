@@ -1,6 +1,15 @@
-# Human Resources project-DEPI
+# HR Analytics Project | DEPI
+
+## Project Overview
+
+This project is part of the Digital Egypt Pioneers Initiative (DEPI) Data Analysis Track.
+
+The main goal is to analyze Human Resources data to identify workforce trends, understand employee satisfaction, explore factors related to employee attrition, and provide data-driven insights that support better HR decision-making.
+
+The project will use Microsoft Power BI and Power Query for data preparation, analysis, and visualization.
 
 ## Team Members
+
 - Amr Galal
 - Omar Fouad
 - Kyrillos Maurice
@@ -8,96 +17,128 @@
 - Mohamed Elfishawy
 - AbdelRahman Morsi
 
----
+## Project Objectives
 
-## Week 1: Data Cleaning and Preprocessing
+- Analyze employee data and identify important workforce trends.
+- Explore relationships between employee attributes and satisfaction levels.
+- Identify potential factors associated with employee attrition.
+- Define relevant KPIs and business questions.
+- Develop an interactive Power BI dashboard.
+- Provide meaningful insights and recommendations to support HR decisions.
 
-### Tasks
-- **Data Preprocessing:** Clean and preprocess the dataset using Power BI.
+## Project Status
+
+**Current Phase: Project Planning & Preparation**
+
+The team is currently preparing the project documentation and defining the analysis requirements and implementation plan.
+
+The official project dataset has not yet been provided. Therefore, data cleaning, actual analysis, dashboard development, and final findings will be completed after receiving the dataset.
+
+The project plan and design documents are preliminary and may be updated based on the structure and content of the official dataset.
+
+## Project Timeline and Planned Tasks
+
+### Week 1: Data Cleaning and Preprocessing
+
+**Planned Tasks**
+
+- Import and explore the provided HR dataset.
 - Identify and handle missing values and duplicate records.
 - Detect and correct data inconsistencies.
-- Transform data types and prepare the dataset for analysis.
+- Review and transform data types.
+- Prepare the dataset for analysis using Power Query.
 
-### Tools
-- Power BI
+**Tools**
+- Microsoft Power BI
 - Power Query
 
-### Deliverables
+**Expected Deliverables**
 - Cleaned dataset ready for analysis.
-- Data preprocessing notebook or documentation.
+- Data preprocessing documentation.
 
----
+### Week 2: Analysis Questions and KPI Definition
 
-## Week 2: Analysis Questions Phase
+**Planned Tasks**
 
-### Tasks
-- **Determine Data Analysis Questions:** Identify all possible analysis questions that can be derived from the dataset and are relevant to the organization's decision-makers.
+- Identify business questions relevant to HR decision-makers.
 - Explore relationships between employee attributes and satisfaction levels.
 - Define key performance indicators (KPIs) and relevant metrics.
+- Determine the analysis requirements based on the available data.
 
-### Tools
-- Power BI
+**Tools**
+- Microsoft Power BI
 - Power Query
 
-### Deliverables
-- A documented set of analysis questions that can be answered using the dataset.
+**Expected Deliverables**
+- Documented analysis questions.
 - Defined KPIs and business requirements.
 
----
+### Week 3: Dashboard Development
 
-## Week 3: Dashboard Development Phase
+**Planned Tasks**
 
-### Tasks
-- **Build Dashboard:** Develop an interactive Power BI dashboard to visualize the answers to the analysis questions.
+- Develop an interactive Power BI dashboard.
 - Create charts, tables, and KPI cards.
 - Add filters and slicers for interactive analysis.
 - Design clear and professional visualizations.
-- Validate the accuracy of the dashboard results.
+- Validate dashboard calculations and results.
 
-### Tools
-- Power BI
+**Tools**
+- Microsoft Power BI
 - Power Query
 - DAX (if required)
 
-### Deliverables
+**Expected Deliverables**
 - Interactive Power BI dashboard.
-- Key findings and insights from the data analysis.
+- Key findings and insights based on the dataset.
 
----
+### Week 4: Final Presentation
 
-## Week 4: Final Presentation Phase
+**Planned Tasks**
 
-### Tasks
-- **Final Presentation:** Prepare a report and presentation summarizing the project work, including data analysis, dashboard development, and key findings.
-- Summarize the data cleaning and preprocessing steps.
-- Present the analysis questions and methodology.
-- Highlight key insights and recommendations.
-- Prepare and review the final presentation.
+- Prepare the final project report and presentation.
+- Summarize data cleaning and preprocessing steps.
+- Present analysis questions and methodology.
+- Highlight key findings and business recommendations.
+- Review and finalize all project deliverables.
 
-### Tools
-- Power BI
+**Tools**
+- Microsoft Power BI
 - Microsoft PowerPoint
 - Microsoft Word or Markdown
 
-### Deliverables
+**Expected Deliverables**
 - Final project report.
 - Final presentation.
 - Completed Power BI dashboard.
 - Cleaned dataset and preprocessing documentation.
 
----
-
 ## Project Tools and Technologies
 
-- **Power BI:** Data analysis and visualization.
-- **Power Query:** Data cleaning and transformation.
-- **DAX:** Calculated measures and KPIs, if required.
-- **Microsoft PowerPoint:** Final presentation.
-- **GitHub:** Project documentation and version control.
+| Tool | Purpose |
+|---|---|
+| Microsoft Power BI | Data analysis and visualization |
+| Power Query | Data cleaning and transformation |
+| DAX | Calculated measures and KPIs, if required |
+| Microsoft PowerPoint | Final project presentation |
+| GitHub | Source code management and project documentation |
 
----
+## Project Documentation
+
+The project documentation covers the following areas:
+
+- Project Planning
+- Stakeholder Analysis
+- Database Design
+- UI/UX Dashboard Design
+
+The documentation will be updated as the project progresses and the official dataset becomes available.
 
 ## Expected Outcome
 
-Transform raw employee data into meaningful insights that help decision-makers understand employee satisfaction, identify improvement opportunities, and make data-driven decisions.
+The expected outcome is to transform raw HR data into meaningful insights that help decision-makers understand workforce trends, evaluate employee satisfaction, identify potential attrition factors, and make informed, data-driven decisions.
+
+## Repository Contents
+
+Project files, documentation, data preparation materials, Power BI files, and presentation materials will be added to this repository as they become available.
 
